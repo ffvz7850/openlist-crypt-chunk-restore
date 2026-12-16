@@ -67,7 +67,7 @@ Crypt 驱动**没有**「内容分块」这个参数，算法内部的 64 KiB �
 
 ### 方式一：直接用 exe
 
-到 Releases 下载 `OpenList的Crypt和分块文件名还原工具_v4.2.exe`（单文件，约 15 MB），双击即用，不需要装 Python。
+到 [Releases](https://github.com/ffvz7850/openlist-crypt-chunk-restore/releases) 下载 `OpenList-Crypt-Chunk-Restore_v4.2.exe`（单文件，约 15 MB），双击即用，不需要装 Python。
 
 - 不写注册表、不装服务；唯一会写的是记住参数的 `%APPDATA%\云盘乱码还原工具\config.json`（密码只做 base64 编码，多人机器请取消勾选「记住密码」）。
 - 首次启动会自解压到临时目录，比源码版慢 1～2 秒，正常。
